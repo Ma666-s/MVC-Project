@@ -1,0 +1,33 @@
+﻿@model DepartmentDetailsDto
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-sm p-4 border-danger">
+        <h3 class="text-danger mb-4">Confirm Delete</h3>
+
+        <p>Are you sure you want to delete <b class="fw-bolder">@Model.Name</b> department?</p>
+
+        <dl class="row">
+            <dt class="col-sm-3 fw-bold">Name</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+
+            <dt class="col-sm-3 fw-bold">Code</dt>
+            <dd class="col-sm-9">@Model.Code</dd>
+
+            <dt class="col-sm-3 fw-bold">Description</dt>
+            <dd class="col-sm-9">@Model.Description</dd>
+        </dl>
+
+        <form asp-action="Delete" asp-route-DeptId="@Model.Id" method="post">
+            @Html.AntiForgeryToken()
+            <input type="hidden" asp-for="Id" />
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <button type="submit" value="Delete" class="btn btn-danger px-4">Delete</button>
+            <a asp-action="Index" class="btn btn-secondary ms-2">Cancel</a>
+        </form>
+    </div>
+</div>
+
+

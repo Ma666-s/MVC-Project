@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC_PL", "MVC_PL\MVC_PL.csproj", "{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC_BLL", "MVC_BLL\MVC_BLL.csproj", "{51484E05-1756-402E-AB2D-CBF0987E6E8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC_DAL", "MVC_DAL\MVC_DAL.csproj", "{E6DF0799-0994-4F10-AF10-91C95AE15D81}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51484E05-1756-402E-AB2D-CBF0987E6E8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51484E05-1756-402E-AB2D-CBF0987E6E8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51484E05-1756-402E-AB2D-CBF0987E6E8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51484E05-1756-402E-AB2D-CBF0987E6E8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6DF0799-0994-4F10-AF10-91C95AE15D81}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6DF0799-0994-4F10-AF10-91C95AE15D81}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6DF0799-0994-4F10-AF10-91C95AE15D81}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6DF0799-0994-4F10-AF10-91C95AE15D81}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C0F241E-A0F3-4A5C-A42A-165F48BEC430}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,15 @@
+E:\Route\backend\MVC\MVCProject\MVC_BLL\bin\Debug\net9.0\MVC_BLL.deps.json
+E:\Route\backend\MVC\MVCProject\MVC_BLL\bin\Debug\net9.0\MVC_BLL.dll
+E:\Route\backend\MVC\MVCProject\MVC_BLL\bin\Debug\net9.0\MVC_BLL.pdb
+E:\Route\backend\MVC\MVCProject\MVC_BLL\bin\Debug\net9.0\MVC_DAL.dll
+E:\Route\backend\MVC\MVCProject\MVC_BLL\bin\Debug\net9.0\MVC_DAL.pdb
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.csproj.AssemblyReference.cache
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.GeneratedMSBuildEditorConfig.editorconfig
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.AssemblyInfoInputs.cache
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.AssemblyInfo.cs
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.csproj.CoreCompileInputs.cache
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.csproj.Up2Date
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.dll
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\refint\MVC_BLL.dll
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\MVC_BLL.pdb
+E:\Route\backend\MVC\MVCProject\MVC_BLL\obj\Debug\net9.0\ref\MVC_BLL.dll

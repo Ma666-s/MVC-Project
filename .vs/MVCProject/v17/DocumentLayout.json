@@ -1,0 +1,475 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Route\\backend\\MVC\\MVCProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\common\\mappingprofiles\\projectmapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\common\\mappingprofiles\\projectmapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\employeedtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\employeedtos\\createdemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\employeedtos\\createdemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\employeedtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\employeedtos\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DF0799-0994-4F10-AF10-91C95AE15D81}|MVC_DAL\\MVC_DAL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_dal\\models\\employees\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DF0799-0994-4F10-AF10-91C95AE15D81}|MVC_DAL\\MVC_DAL.csproj|solutionrelative:mvc_dal\\models\\employees\\employeetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6DF0799-0994-4F10-AF10-91C95AE15D81}|MVC_DAL\\MVC_DAL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_dal\\models\\shared\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6DF0799-0994-4F10-AF10-91C95AE15D81}|MVC_DAL\\MVC_DAL.csproj|solutionrelative:mvc_dal\\models\\shared\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\services\\employeeservice\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\services\\employeeservice\\employeeservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\services\\departmentservice\\departmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\services\\departmentservice\\departmentservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\departmentdtos\\updatedepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\departmentdtos\\updatedepartmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\departmentdtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\departmentdtos\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\departmentdtos\\departmentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\departmentdtos\\departmentdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_bll\\dtos\\departmentdtos\\departmentcreateddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51484E05-1756-402E-AB2D-CBF0987E6E8B}|MVC_BLL\\MVC_BLL.csproj|solutionrelative:mvc_bll\\dtos\\departmentdtos\\departmentcreateddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|e:\\route\\backend\\mvc\\mvcproject\\mvc_pl\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5B469DAD-C7BE-4D0B-B429-B9E3C7112144}|MVC_PL\\MVC_PL.csproj|solutionrelative:mvc_pl\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 26,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\EmployeeDtos\\EmployeeDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\EmployeeDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\EmployeeDtos\\EmployeeDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:35:55.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreatedEmployeeDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\CreatedEmployeeDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\EmployeeDtos\\CreatedEmployeeDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\CreatedEmployeeDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\EmployeeDtos\\CreatedEmployeeDto.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA/wCQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T15:26:48.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\EmployeeDtos\\UpdateEmployeeDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\EmployeeDtos\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\EmployeeDtos\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwCYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T15:24:29.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeType.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_DAL\\Models\\Employees\\EmployeeType.cs",
+              "RelativeDocumentMoniker": "MVC_DAL\\Models\\Employees\\EmployeeType.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_DAL\\Models\\Employees\\EmployeeType.cs",
+              "RelativeToolTip": "MVC_DAL\\Models\\Employees\\EmployeeType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:42:38.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_DAL\\Models\\Shared\\Gender.cs",
+              "RelativeDocumentMoniker": "MVC_DAL\\Models\\Shared\\Gender.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_DAL\\Models\\Shared\\Gender.cs",
+              "RelativeToolTip": "MVC_DAL\\Models\\Shared\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:41:56.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T12:59:01.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:44:31.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Department\\Index.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T11:44:18.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeServices.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Services\\EmployeeService\\EmployeeServices.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Services\\EmployeeService\\EmployeeServices.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Services\\EmployeeService\\EmployeeServices.cs",
+              "RelativeToolTip": "MVC_BLL\\Services\\EmployeeService\\EmployeeServices.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T11:37:39.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateDepartmentDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\UpdateDepartmentDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\DepartmentDtos\\UpdateDepartmentDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\UpdateDepartmentDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\DepartmentDtos\\UpdateDepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:36.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:24.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DepartmentDetailsDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDetailsDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDetailsDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDetailsDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentDetailsDto.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:14.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DepartmentCreatedDto.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentCreatedDto.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentCreatedDto.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentCreatedDto.cs",
+              "RelativeToolTip": "MVC_BLL\\Dtos\\DepartmentDtos\\DepartmentCreatedDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:54:01.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectMapperProfile.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Common\\MappingProfiles\\ProjectMapperProfile.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Common\\MappingProfiles\\ProjectMapperProfile.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Common\\MappingProfiles\\ProjectMapperProfile.cs",
+              "RelativeToolTip": "MVC_BLL\\Common\\MappingProfiles\\ProjectMapperProfile.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:46:05.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DepartmentServices.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Services\\DepartmentService\\DepartmentServices.cs",
+              "RelativeDocumentMoniker": "MVC_BLL\\Services\\DepartmentService\\DepartmentServices.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_BLL\\Services\\DepartmentService\\DepartmentServices.cs",
+              "RelativeToolTip": "MVC_BLL\\Services\\DepartmentService\\DepartmentServices.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA6wDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:32:27.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC_PL\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC_PL\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:30:00.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "MVC_PL\\Controllers\\DepartmentController.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "MVC_PL\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAswB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T09:21:02.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:28:21.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "site.js",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "MVC_PL\\wwwroot\\js\\site.js",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "MVC_PL\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-18T09:23:57.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:22:15.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:22:03.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:21:47.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Department\\Create.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:21:33.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T09:18:05.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T19:40:41.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVC_PL\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "MVC_PL\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T18:59:07.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "MVC_PL\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "MVC_PL\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T11:33:04.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Program.cs",
+              "RelativeDocumentMoniker": "MVC_PL\\Program.cs",
+              "ToolTip": "E:\\Route\\backend\\MVC\\MVCProject\\MVC_PL\\Program.cs",
+              "RelativeToolTip": "MVC_PL\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T09:15:19.105Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
